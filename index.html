@@ -33,16 +33,17 @@
         <!-- Navigation -->
         <nav class="top-nav">
             <ul>
-                <li><a href="#" class="active">NEWS</a></li>
-                <li><a href="#">PREVIEWS</a></li>
-                <li><a href="#">REVIEWS</a></li>
-                <li><a href="#">FEATURES</a></li>
-                <li><a href="#">VIDEOS</a></li>
+                <li><a href="#" class="nav-link active" data-target="page-home">HOME</a></li>
+                <li><a href="#" class="nav-link" data-target="page-news">NEWS</a></li>
+                <li><a href="#" class="nav-link" data-target="page-previews">PREVIEWS</a></li>
+                <li><a href="#" class="nav-link" data-target="page-reviews">REVIEWS</a></li>
+                <li><a href="#" class="nav-link" data-target="page-features">FEATURES</a></li>
+                <li><a href="#" class="nav-link" data-target="page-videos">VIDEOS</a></li>
             </ul>
         </nav>
 
-        <!-- Main Content -->
-        <main class="main-content">
+        <!-- Main Content (Home) -->
+        <main class="main-content page-section active-page" id="page-home">
             <!-- Left Sidebar -->
             <aside class="left-sidebar">
                 <div class="status-indicator">
@@ -92,6 +93,46 @@
                 <img src="assets/character.png" alt="Sci-fi Character" class="character-image">
             </div>
         </main>
+
+        <!-- Dynamic Sub-Pages -->
+        <section class="page-section hidden" id="page-news">
+            <div class="page-inner">
+                <h2 class="page-title">Latest Transmissions</h2>
+                <div class="page-grid">
+                    <div class="news-card"><h3>Season Update 3.2</h3><p>Read about the latest weapons balancing and patch details.</p></div>
+                    <div class="news-card"><h3>Developer Insights</h3><p>The team talks about the new raid mechanics and visual design.</p></div>
+                    <div class="news-card"><h3>Community Focus</h3><p>Highlighting the best community creations this week.</p></div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="page-section hidden" id="page-previews">
+            <div class="page-inner">
+                <h2 class="page-title">Previews</h2>
+                <p class="page-desc">Get a sneak peek at upcoming game modes, weapons, and seasonal activities arriving next month.</p>
+            </div>
+        </section>
+
+        <section class="page-section hidden" id="page-reviews">
+            <div class="page-inner">
+                <h2 class="page-title">Reviews</h2>
+                <p class="page-desc">Read what the community and critics are saying about the latest expansions.</p>
+            </div>
+        </section>
+
+        <section class="page-section hidden" id="page-features">
+            <div class="page-inner">
+                <h2 class="page-title">Features</h2>
+                <p class="page-desc">Deep-dive articles into the mechanics and expanded lore of the universe.</p>
+            </div>
+        </section>
+
+        <section class="page-section hidden" id="page-videos">
+            <div class="page-inner">
+                <h2 class="page-title">Videos</h2>
+                <p class="page-desc">Watch the latest cinematic trailers, ViDocs, and developer updates.</p>
+            </div>
+        </section>
     </div>
 
     <script src="script.js"></script>
