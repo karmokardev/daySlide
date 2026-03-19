@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destiny 2: Season of the Splicer</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+    <div class="particles" id="particles"></div>
+    
+    <!-- Sci-Fi HUD Assets -->
+    <div class="hud-assets">
+        <svg class="hud-ring rotating-slow" viewBox="0 0 500 500" width="800" height="800">
+            <circle cx="250" cy="250" r="200" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="2" stroke-dasharray="2 10 20 10"></circle>
+            <circle cx="250" cy="250" r="220" fill="none" stroke="rgba(210, 123, 76, 0.15)" stroke-width="1" stroke-dasharray="1 5"></circle>
+            <circle cx="250" cy="250" r="180" fill="none" stroke="rgba(147, 112, 219, 0.1)" stroke-width="4" stroke-dasharray="50 20 10 20"></circle>
+            <path d="M 50 250 A 200 200 0 0 1 450 250" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"></path>
+        </svg>
+        <svg class="hud-ring rotating-fast-reverse" viewBox="0 0 500 500" width="600" height="600">
+            <circle cx="250" cy="250" r="160" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="2" stroke-dasharray="5 5 20 5"></circle>
+            <path d="M 90 250 A 160 160 0 0 1 410 250" fill="none" stroke="var(--accent-color)" stroke-width="2" stroke-dasharray="20 100 20 100"></path>
+        </svg>
+    </div>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="top-nav">
+            <ul>
+                <li><a href="#" class="active">NEWS</a></li>
+                <li><a href="#">PREVIEWS</a></li>
+                <li><a href="#">REVIEWS</a></li>
+                <li><a href="#">FEATURES</a></li>
+                <li><a href="#">VIDEOS</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Sidebar -->
+            <aside class="left-sidebar">
+                <div class="status-indicator">
+                    <span>GAMEDATE</span>
+                    <div class="circle-ring"></div>
+                </div>
+
+                <div class="release-date-text">Release Date</div>
+
+                <div class="timeline">
+                    <div class="month">January</div>
+                    <div class="month">February</div>
+                    <div class="month">March</div>
+                    <div class="month">April</div>
+                    <div class="month active-month">May</div>
+                    <div class="month">June</div>
+                    <div class="month">July</div>
+                    <div class="month">August</div>
+                    <div class="month">September</div>
+                    <div class="month">October</div>
+                </div>
+            </aside>
+
+            <!-- Center Content -->
+            <div class="center-content">
+                <div class="date-large">
+                    <h1 class="day">03</h1>
+                    <span class="month-label">May</span>
+                </div>
+
+                <div class="game-info">
+                    <div class="glowing-dot"></div>
+                    <h2 class="title">Destiny 2: Season of the<br>Splicer</h2>
+                    <div class="platforms">
+                        <span>PlayStation 5</span> &bull;
+                        <span>Xbox Series X/S</span> &bull;
+                        <span>PlayStation 4</span> &bull;
+                        <span>Xbox One</span> &bull;
+                        <span>PC</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Content / Character -->
+            <div class="character-container">
+                <img src="assets/character.png" alt="Sci-fi Character" class="character-image">
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
